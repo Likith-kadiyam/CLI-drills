@@ -1,0 +1,64 @@
+==>DRILL 1
+
+** Commands For Creating Directory structure **
+
+** assuming it is in the home directory **
+
+-> mkdir hello    - for creating "hello" named  directory
+-> mkdir five
+-> mkdir one       - for creating two sub directories
+
+** for creating sub directories and sub files in "five" directory **
+
+-> cd five
+-> mkdir six
+-> cd six
+-> touch c.txt 	      - for create .txt file
+-> mkdir seven
+-> cd seven
+-> touch error.log
+
+** for creating sub directories and sub files in "one" directory **
+
+-> cd ~/hello	    -need to go back to "hello" directory
+-> cd one
+-> touch a.txt
+-> touch b.txt
+-> mkdir two
+-> cd two
+-> touch d.txt
+-> mkdir three
+-> cd three
+-> touch e.txt
+-> mkdir four 
+-> cd four 
+-> touch access.log
+
+*** problems and answers *** 
+
+1) Delete all the files having the .log extension
+
+A) find ~/hello -type f -name "*.log" -delete
+
+used "find" because it will goes to sub directories as well, not the current directory
+
+2) Adding content to a.txt
+
+A) cd one
+   echo "Unix is a family of multitasking, multiuser computer operating systems that derive from the original AT&T Unix, development starting in the 1970s at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others" >> a.txt
+   
+   
+3) delete the directory named five.
+A) rm -r five
+
+4) Rename the one directory to uno
+A) mv one uno
+
+5) Move a.txt to two directory
+A) mv ~/hello/uno/a.txt ~/hello/uno/two/
+
+
+
+
+
+
